@@ -15,7 +15,7 @@
 > PasswordRecovery (futuro): solicitação de redefinição de senha.
 
 **2. Módulo: Gerenciamento de Usuários**
-Permite CRUD de usuários (advogados e secretários).
+Permite CRUD de usuários.
 
 > 🔹 Componentes:
 > UserList: exibe todos os usuários cadastrados.
