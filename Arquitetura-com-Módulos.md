@@ -1,6 +1,6 @@
-#Módulos e Componentes
+# Módulos e Componentes
 
-1. Módulo: Autenticação
+**1. Módulo: Autenticação**
 > Responsável por autenticar usuários e manter sessões seguras.
 
 > 🔹 Componentes:
@@ -14,7 +14,7 @@
 
 > PasswordRecovery (futuro): solicitação de redefinição de senha.
 
-2. Módulo: Gerenciamento de Usuários
+**2. Módulo: Gerenciamento de Usuários**
 Permite CRUD de usuários (advogados e secretários).
 
 > 🔹 Componentes:
@@ -28,7 +28,7 @@ Permite CRUD de usuários (advogados e secretários).
 
 > ValidationNotifier: alerta de erros (ex: e-mail já existente).
 
-3. Módulo: Calendário e Compromissos
+**3. Módulo: Calendário e Compromissos**
 > O coração do sistema: exibição e gestão de compromissos jurídicos.
 
 > 🔹 Componentes:
@@ -46,7 +46,7 @@ Permite CRUD de usuários (advogados e secretários).
 
 > AppointmentValidator: validações como data/hora inválida.
 
-4. Módulo: Filtragem e Busca
+**4. Módulo: Filtragem e Busca**
 > Filtra compromissos por advogado, data e status.
 
 > 🔹 Componentes:
@@ -58,7 +58,7 @@ Permite CRUD de usuários (advogados e secretários).
 
 > FilteredAppointmentsList: lista de compromissos atualizada.
 
-5. Módulo: Notificações
+**5. Módulo: Notificações**
 > Gerencia alertas automáticos para os usuários.
 
 > 🔹 Componentes:
@@ -68,7 +68,7 @@ Permite CRUD de usuários (advogados e secretários).
 
 > UserNotificationPreferences (futuro): configurações de recebimento.
 
-6. Módulo: Histórico e Logs
+**6. Módulo: Histórico e Logs**
 > Auditoria e rastreabilidade das ações realizadas no sistema.
 
 > 🔹 Componentes:
@@ -78,7 +78,7 @@ Permite CRUD de usuários (advogados e secretários).
 
 > LogExporter (futuro): exportação de logs em CSV/PDF.
 
-7. Módulo: Interface e Navegação
+**7. Módulo: Interface e Navegação**
 > Responsável pelo layout e experiência do usuário.
 
 > 🔹 Componentes:
@@ -94,7 +94,7 @@ Permite CRUD de usuários (advogados e secretários).
 
 > PageNotFound: rota para páginas inexistentes.
 
-8. Módulo: Backend API
+**8. Módulo: Backend API**
 > Gerencia todas as requisições e persistência de dados.
 
 > 🔹 Componentes:
@@ -112,7 +112,7 @@ Permite CRUD de usuários (advogados e secretários).
 
 > RateLimiter: limita acessos consecutivos ao sistema.
 
-9. Módulo: Banco de Dados (PostgreSQL via Sequelize)
+**9. Módulo: Banco de Dados **
 > Estrutura relacional para armazenar informações.
 
 > 🔹 Tabelas:
