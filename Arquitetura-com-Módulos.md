@@ -3,7 +3,7 @@
 **1. Módulo: Autenticação**
 > Responsável por autenticar usuários e manter sessões seguras.
 
-> 🔹 Componentes:
+**🔹 Componentes:**
 > LoginForm: formulário de login.
 
 > JWTService: geração e validação de tokens JWT.
@@ -17,7 +17,7 @@
 **2. Módulo: Gerenciamento de Usuários**
 Permite CRUD de usuários.
 
-> 🔹 Componentes:
+**🔹 Componentes:**
 > UserList: exibe todos os usuários cadastrados.
 
 > UserForm: formulário para criação/edição de usuários.
@@ -31,7 +31,7 @@ Permite CRUD de usuários.
 **3. Módulo: Calendário e Compromissos**
 > O coração do sistema: exibição e gestão de compromissos jurídicos.
 
-> 🔹 Componentes:
+**🔹 Componentes:**
 > CalendarView: exibe o calendário interativo.
 
 > AppointmentCard: exibe informações resumidas no calendário (data, horário, título).
@@ -49,7 +49,7 @@ Permite CRUD de usuários.
 **4. Módulo: Filtragem e Busca**
 > Filtra compromissos por advogado, data e status.
 
-> 🔹 Componentes:
+**🔹 Componentes:**
 > DateFilter: seletor de datas.
 
 > LawyerFilter: dropdown de advogados.
@@ -61,7 +61,7 @@ Permite CRUD de usuários.
 **5. Módulo: Notificações**
 > Gerencia alertas automáticos para os usuários.
 
-> 🔹 Componentes:
+**🔹 Componentes:**
 > EmailNotifier: envio de lembretes por e-mail.
 
 > NotificationScheduler: agendamento de notificações baseado na data do compromisso.
@@ -71,7 +71,7 @@ Permite CRUD de usuários.
 **6. Módulo: Histórico e Logs**
 > Auditoria e rastreabilidade das ações realizadas no sistema.
 
-> 🔹 Componentes:
+**🔹 Componentes:**
 > LogTracker: registra alterações nos compromissos.
 
 > HistoryViewer (admin): visualização dos logs.
@@ -81,7 +81,7 @@ Permite CRUD de usuários.
 **7. Módulo: Interface e Navegação**
 > Responsável pelo layout e experiência do usuário.
 
-> 🔹 Componentes:
+**🔹 Componentes:**
 > SidebarMenu: menu de navegação lateral (agenda, usuários, configurações).
 
 > Header: barra superior com informações do usuário logado.
@@ -97,7 +97,7 @@ Permite CRUD de usuários.
 **8. Módulo: Backend API**
 > Gerencia todas as requisições e persistência de dados.
 
-> 🔹 Componentes:
+**🔹 Componentes:**
 > UserController: endpoints de gerenciamento de usuários.
 
 > AuthController: endpoints de login e autenticação.
@@ -115,7 +115,7 @@ Permite CRUD de usuários.
 **9. Módulo: Banco de Dados**
 > Estrutura relacional para armazenar informações.
 
-> 🔹 Tabelas:
+**🔹 Tabelas:**
 > usuarios (id, nome, email, senha_hash, tipo_usuario)
 
 > compromissos (id, data, horario_inicio, horario_fim, titulo, descricao, advogado_id)
