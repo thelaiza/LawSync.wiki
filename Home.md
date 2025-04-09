@@ -9,4 +9,4 @@ O LawSync foi criado para atender às necessidades de advogados e secretários, 
 **Nossos principais objetivos são:**
 
 * **Otimizar o tempo:** Permitir que advogados foquem em suas atividades principais, com a agenda organizada e acessível.
-* **Aumentar a eficiência:** Oferecer ferramentas para secretários gerenciarem múltiplas agendas de forma intuitiva.
+* **Aumentar a eficiência:** Oferecer ferramentas para advogados gerenciarem suas agendas de forma intuitiva.
