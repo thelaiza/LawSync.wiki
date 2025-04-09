@@ -112,7 +112,7 @@ Permite CRUD de usuários (advogados e secretários).
 
 > RateLimiter: limita acessos consecutivos ao sistema.
 
-**9. Módulo: Banco de Dados **
+**9. Módulo: Banco de Dados**
 > Estrutura relacional para armazenar informações.
 
 > 🔹 Tabelas:
