@@ -17,7 +17,7 @@
 ***
 
 **2. Módulo: Gerenciamento de Usuários**
-Permite CRUD de usuários.
+> Permite CRUD de usuários.
 
 **🔹 Componentes:**
 > UserList: exibe todos os usuários cadastrados.
