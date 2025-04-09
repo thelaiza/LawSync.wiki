@@ -4,7 +4,7 @@ Esta é a documentação oficial do projeto **LawSync: Agenda Jurídica**, uma p
 
 ## 🎯 Sobre o LawSync
 
-O LawSync foi criado para atender às necessidades de advogados e secretários, oferecendo uma maneira eficiente de organizar agendas, agendar reuniões e garantir que todos estejam sempre informados sobre os compromissos do escritório.
+O LawSync foi criado para atender às necessidades de advogados, oferecendo uma maneira eficiente de organizar agendas, agendar reuniões e garantir que todos estejam sempre informados sobre os compromissos do escritório.
 
 **Nossos principais objetivos são:**
 
