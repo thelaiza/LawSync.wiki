@@ -14,6 +14,7 @@
 
 > PasswordRecovery (futuro): solicitação de redefinição de senha.
 
+
 **2. Módulo: Gerenciamento de Usuários**
 Permite CRUD de usuários.
 
@@ -27,6 +28,7 @@ Permite CRUD de usuários.
 > RoleSelector: escolha de tipo de usuário no cadastro.
 
 > ValidationNotifier: alerta de erros (ex: e-mail já existente).
+
 
 **3. Módulo: Calendário e Compromissos**
 > O coração do sistema: exibição e gestão de compromissos jurídicos.
@@ -46,6 +48,7 @@ Permite CRUD de usuários.
 
 > AppointmentValidator: validações como data/hora inválida.
 
+
 **4. Módulo: Filtragem e Busca**
 > Filtra compromissos por advogado, data e status.
 
@@ -58,6 +61,7 @@ Permite CRUD de usuários.
 
 > FilteredAppointmentsList: lista de compromissos atualizada.
 
+
 **5. Módulo: Notificações**
 > Gerencia alertas automáticos para os usuários.
 
@@ -68,6 +72,7 @@ Permite CRUD de usuários.
 
 > UserNotificationPreferences (futuro): configurações de recebimento.
 
+
 **6. Módulo: Histórico e Logs**
 > Auditoria e rastreabilidade das ações realizadas no sistema.
 
@@ -77,6 +82,7 @@ Permite CRUD de usuários.
 > HistoryViewer (admin): visualização dos logs.
 
 > LogExporter (futuro): exportação de logs em CSV/PDF.
+
 
 **7. Módulo: Interface e Navegação**
 > Responsável pelo layout e experiência do usuário.
@@ -93,6 +99,7 @@ Permite CRUD de usuários.
 > ErrorToast: exibe mensagens de erro e sucesso.
 
 > PageNotFound: rota para páginas inexistentes.
+
 
 **8. Módulo: Backend API**
 > Gerencia todas as requisições e persistência de dados.
@@ -111,6 +118,7 @@ Permite CRUD de usuários.
 > MiddlewareAuth: valida JWT nas rotas privadas.
 
 > RateLimiter: limita acessos consecutivos ao sistema.
+
 
 **9. Módulo: Banco de Dados**
 > Estrutura relacional para armazenar informações.
