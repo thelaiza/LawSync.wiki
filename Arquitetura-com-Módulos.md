@@ -1,18 +1,18 @@
 # Módulos e Componentes
 
 **1. Módulo: Autenticação**
-> Responsável por autenticar usuários e manter sessões seguras.
+> > Responsável por autenticar usuários e manter sessões seguras.
 
-> 🔹 Componentes:
-> LoginForm: formulário de login.
+> > 🔹 Componentes:
+> > LoginForm: formulário de login.
 
-> JWTService: geração e validação de tokens JWT.
+> > JWTService: geração e validação de tokens JWT.
 
-> AuthMiddleware: middleware para proteger rotas.
+> > AuthMiddleware: middleware para proteger rotas.
 
-> SessionRedirector: redirecionamento de usuários após login com base no tipo (advogado/secretário).
+> > SessionRedirector: redirecionamento de usuários após login com base no tipo (advogado/secretário).
 
-> PasswordRecovery (futuro): solicitação de redefinição de senha.
+> > PasswordRecovery (futuro): solicitação de redefinição de senha.
 
 **2. Módulo: Gerenciamento de Usuários**
 Permite CRUD de usuários.
