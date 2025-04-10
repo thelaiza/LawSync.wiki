@@ -66,31 +66,7 @@
 
 ***
 
-**5. Módulo: Notificações**
-> Gerencia alertas automáticos para os usuários.
-
-**🔹 Componentes:**
-> EmailNotifier: envio de lembretes por e-mail.
-
-> NotificationScheduler: agendamento de notificações baseado na data do compromisso.
-
-> UserNotificationPreferences (futuro): configurações de recebimento.
-
-***
-
-**6. Módulo: Histórico e Logs**
-> Auditoria e rastreabilidade das ações realizadas no sistema.
-
-**🔹 Componentes:**
-> LogTracker: registra alterações nos compromissos.
-
-> HistoryViewer (admin): visualização dos logs.
-
-> LogExporter (futuro): exportação de logs em CSV/PDF.
-
-***
-
-**7. Módulo: Interface e Navegação**
+**5. Módulo: Interface e Navegação**
 > Responsável pelo layout e experiência do usuário.
 
 **🔹 Componentes:**
@@ -108,7 +84,7 @@
 
 ***
 
-**8. Módulo: Backend API**
+**6. Módulo: Backend API**
 > Gerencia todas as requisições e persistência de dados.
 
 **🔹 Componentes:**
@@ -128,7 +104,7 @@
 
 ***
 
-**9. Módulo: Banco de Dados**
+**7. Módulo: Banco de Dados**
 > Estrutura relacional para armazenar informações.
 
 **🔹 Tabelas:**
